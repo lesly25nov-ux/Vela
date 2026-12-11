@@ -1,0 +1,15 @@
+# Secretos: NUNCA se suben al repositorio
+.env
+.env.*
+!.env.example
+# Dependencias y builds
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+frontend/dist/
+frontend/dist-ssr/
+# Datos locales (base de datos, correos de prueba)
+backend/var/
+.pytest_cache/
+.DS_Store

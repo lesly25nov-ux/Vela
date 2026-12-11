@@ -1,0 +1,17 @@
+CÓMO VER LA WEB DE VELA EN TU COMPUTADORA
+================================================
+
+La carpeta  frontend/dist  es la web ya compilada (todas las páginas listas).
+Para verla necesitas un mini servidor local (abrir index.html con doble clic NO funciona).
+
+OPCIÓN 1 — Windows (requiere Python: https://www.python.org/downloads/ , marca "Add to PATH")
+   Doble clic en  ver-web-windows.bat  → se abre http://localhost:8080
+
+OPCIÓN 2 — Mac o Linux
+   Abre una terminal en esta carpeta y escribe:   python3 -m http.server 8080 -d frontend/dist
+   Luego abre http://localhost:8080 en el navegador.
+
+Compila el boceto con:  cd frontend  y  VITE_DEMO=1 npm run build
+QUÉ FUNCIONA EN ESTA VISTA (modo boceto): todas las páginas, fotos, filtros, búsqueda, carrito,
+checkout y pago SIMULADO (no se cobra nada), más el panel GA4 que muestra los eventos.
+Para la tienda completa sigue el README.md (sección "Arrancar en tu computadora").

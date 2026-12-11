@@ -1,6 +1,6 @@
 // Publicación de la web en Cloudflare Workers (archivos estáticos). No contiene secretos.
 {
-  "name": "vela-tienda",
+  "name": "vela",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./dist",

@@ -1,0 +1,75 @@
+@import "tailwindcss";
+@import "@fontsource/cormorant-garamond/400.css";
+@import "@fontsource/cormorant-garamond/500.css";
+@import "@fontsource/cormorant-garamond/400-italic.css";
+@import "@fontsource/cormorant-garamond/500-italic.css";
+@import "@fontsource/manrope/400.css";
+@import "@fontsource/manrope/500.css";
+@import "@fontsource/manrope/600.css";
+
+/* Identidad VELA (medida del sitio en PDF): crema cálido, vino profundo, negro del pie y dorado del logo (la vela).
+   Contraste WCAG AA verificado: noche/crema 17,3:1 · humo/crema 6,7:1 · vino/crema 11,8:1 · perla/vino 12,5:1 ·
+   oro-oscuro/crema 5,0:1 · oro/noche 7,5:1 · alerta/crema 6,6:1 · ok/crema 6,0:1.
+   El dorado claro (oro) es decorativo: líneas, viñetas y textos sobre el negro del pie; nunca texto sobre crema. */
+@theme {
+  --color-crema: #f9f8f4;     /* fondo principal */
+  --color-perla: #ffffff;     /* tarjetas y ventanas */
+  --color-lino: #f3eee8;      /* bandas y bloques */
+  --color-rosa: #f7edeb;      /* bloque «Cómo combinarlo» */
+  --color-linea: #e6ddd3;     /* bordes */
+  --color-noche: #161414;     /* texto y pie de página */
+  --color-humo: #5e5653;      /* texto secundario */
+  --color-vino: #5c1f26;      /* botones y acentos de marca */
+  --color-vino-oscuro: #441419;
+  --color-oro: #c5a059;       /* dorado del logo: solo decorativo o sobre fondo oscuro */
+  --color-oro-oscuro: #7f6129; /* dorado para textos pequeños sobre crema */
+  --color-alerta: #a3302a;
+  --color-ok: #2f6b45;
+
+  --font-serif: "Cormorant Garamond", "Times New Roman", serif;
+  --font-sans: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --tracking-marca: 0.24em;
+}
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body { @apply bg-crema text-noche font-sans antialiased; font-size: 1rem; line-height: 1.65; }
+  h1, h2, h3 { @apply font-serif font-normal; line-height: 1.08; letter-spacing: -0.005em; }
+  h1 em, h2 em, h3 em { @apply italic text-vino; }
+  :focus-visible { outline: 2px solid var(--color-vino); outline-offset: 3px; }
+  ::selection { background: var(--color-rosa); }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+  }
+}
+
+@utility enlace { @apply underline decoration-oro underline-offset-4 transition-colors hover:decoration-vino; }
+
+@layer components {
+  .contenedor { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; }
+  .sobretitulo { @apply font-sans text-[0.72rem] font-semibold uppercase text-oro-oscuro; letter-spacing: var(--tracking-marca); }
+  .boton { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-vino bg-vino px-8 text-[0.8rem] font-semibold uppercase text-perla transition-colors hover:bg-vino-oscuro hover:border-vino-oscuro disabled:cursor-not-allowed disabled:opacity-50; letter-spacing: 0.16em; }
+  .boton-claro { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-noche/25 bg-transparent px-8 text-[0.8rem] font-semibold uppercase text-noche transition-colors hover:border-vino hover:text-vino; letter-spacing: 0.16em; }
+  .boton-oscuro { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-noche bg-noche px-8 text-[0.8rem] font-semibold uppercase text-perla transition-colors hover:bg-vino hover:border-vino; letter-spacing: 0.16em; }
+  .boton-perla { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-perla px-8 text-[0.8rem] font-semibold uppercase text-vino transition-colors hover:bg-oro hover:text-noche; letter-spacing: 0.16em; }
+  .enlace-flecha { @apply inline-flex min-h-11 items-center gap-2 border-b border-oro text-[0.8rem] font-semibold uppercase text-noche transition-colors hover:text-vino; letter-spacing: 0.16em; }
+  .campo { @apply block min-h-12 w-full rounded-xl border border-linea bg-perla px-4 py-3 text-base text-noche placeholder:text-humo/80 focus:border-vino focus:outline-none; }
+  .etiqueta { @apply mb-1.5 block text-sm text-noche; }
+  .insignia { @apply inline-flex items-center rounded-full bg-[#f3e6cf] px-3 py-1 text-[0.65rem] font-semibold uppercase text-oro-oscuro; letter-spacing: 0.16em; }
+  .insignia-oscura { @apply inline-flex items-center rounded-full bg-noche px-3 py-1 text-[0.65rem] font-semibold uppercase text-perla; letter-spacing: 0.16em; }
+  .pendiente { @apply inline-block rounded-md border border-dashed border-oro-oscuro bg-perla px-2 py-0.5 font-sans text-xs uppercase text-oro-oscuro; letter-spacing: 0.06em; }
+  .tarjeta { @apply rounded-3xl border border-linea bg-perla; }
+  /* Solo hijos directos: los bloques «not-prose» (formularios, botones) no heredan estos estilos. */
+  .prosa > h2 { @apply mt-10 mb-3 text-2xl sm:text-3xl; }
+  .prosa > h3 { @apply mt-6 mb-2 font-sans text-base font-semibold; }
+  .prosa > p, .prosa > ul > li { @apply text-humo; }
+  .prosa > p { @apply mb-4; }
+  .prosa > ul { @apply mb-4 list-disc space-y-1.5 pl-5 marker:text-oro; }
+  .prosa > p a, .prosa > ul a { @apply enlace text-noche; }
+}
+
+/* Cinta de valores de la portada (como en el sitio en PDF). Se detiene si la persona prefiere menos movimiento. */
+@keyframes cinta { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.cinta { animation: cinta 38s linear infinite; }
+@media (prefers-reduced-motion: reduce) { .cinta { animation: none; } }

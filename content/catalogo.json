@@ -1,0 +1,2549 @@
+{
+ "generado_desde": "Catalogo-tienda-completo.xlsx",
+ "boceto": true,
+ "iva": 0.15,
+ "categorias": [
+  {
+   "id": "C01",
+   "nombre": "Casuales",
+   "slug": "casuales",
+   "descripcion": "Vestidos casuales para resolver el día con estilo: camiseros, de mezclilla, de punto y oversize. Son prendas cómodas que acompañan una jornada completa, de la oficina al café de la tarde, y se combinan con tenis, botines o sandalias. En VELA buscamos que cada vestido combine comodidad, estilo y personalidad. Elige tu talla y color, agrégalo al carrito y recíbelo en cualquier ciudad del Ecuador.",
+   "orden": 1
+  },
+  {
+   "id": "C02",
+   "nombre": "Frescos y fluidos",
+   "slug": "frescos-y-fluidos",
+   "descripcion": "Vestidos de telas ligeras y caída fluida: lino natural, rayón y algodón con niveles y frunces. Son ideales para los días de sol en la Sierra y la Costa, para escapadas al campo y para quienes prefieren siluetas que no aprietan. Combínalos con sandalias de cuero, alpargatas o botas bajas y accesorios dorados. Elige tu talla y color y compra en línea con envío a todo el Ecuador.",
+   "orden": 2
+  },
+  {
+   "id": "C03",
+   "nombre": "Románticos",
+   "slug": "romanticos",
+   "descripcion": "Vestidos con estampados florales, lunares, lazos y volantes para quienes disfrutan de un estilo femenino y delicado. Funcionan para paseos, almuerzos especiales y reuniones con amigas, y cambian de carácter con un accesorio: sandalias planas de día y tacón bajo para la tarde. Elige tu talla y color, agrégalo al carrito y te lo enviamos a cualquier ciudad del Ecuador.",
+   "orden": 3
+  },
+  {
+   "id": "C04",
+   "nombre": "Elegantes",
+   "slug": "elegantes",
+   "descripcion": "Vestidos de líneas limpias y telas con brillo suave para cenas, eventos y salidas especiales: satén, cortes al cuerpo, escotes asimétricos y mangas abullonadas. Son piezas que elevan cualquier ocasión sin perder comodidad. Combínalas con tacones, aros dorados y un bolso pequeño. Elige tu talla y color y compra en línea con envío a todo el Ecuador.",
+   "orden": 4
+  },
+  {
+   "id": "C05",
+   "nombre": "Conjuntos y enterizos",
+   "slug": "conjuntos-y-enterizos",
+   "descripcion": "Conjuntos de dos piezas y enterizos para cuando quieres la presencia de un vestido con la comodidad de un pantalón. Tienen cintura alta con cinturón y pierna ancha que estiliza la figura. Funcionan para la oficina, una reunión o una cena con solo cambiar los zapatos. Elige tu talla, agrégalo al carrito y recíbelo en cualquier ciudad del Ecuador.",
+   "orden": 5
+  }
+ ],
+ "productos": [
+  {
+   "id": "P01",
+   "nombre": "Vestido Camisero",
+   "slug": "vestido-camisero",
+   "categoria": "casuales",
+   "categoria_nombre": "Casuales",
+   "descripcion_corta": "Vestido camisero de algodón peinado con cuello clásico, botones frontales y cinturón de la misma tela. Cómodo para jornadas completas.",
+   "descripcion_larga": "Inspirado en la sastrería clásica y reinterpretado para el día a día, el vestido camisero de VELA combina estructura y suavidad. Su cuello camisero y sus botones frontales le dan un aire ordenado y elegante, mientras que la tela de algodón peinado, de caída suave, lo hace cómodo para jornadas completas. Incluye cinturón de la misma tela para ajustar la cintura, bolsillos laterales funcionales y mangas largas con puño para arremangar. Es una pieza versátil: funciona igual con tenis deportivos que con sandalias de cuña, o con mocasines y un blazer beige para la oficina.",
+   "precio": 32.99,
+   "precio_anterior": null,
+   "precio_incluye_iva": true,
+   "moneda": "USD",
+   "especificaciones": [
+    "Algodón peinado de caída suave",
+    "cuello camisero",
+    "botones frontales",
+    "cinturón de la misma tela",
+    "bolsillos laterales funcionales",
+    "mangas largas con puño."
+   ],
+   "peso_kg": null,
+   "dimensiones_cm": [
+    null,
+    null,
+    null
+   ],
+   "cuidados": null,
+   "etiquetas": [
+    "vestido camisero",
+    "vestido casual",
+    "algodón",
+    "vestido para mujer",
+    "Riobamba"
+   ],
+   "seo_titulo": "Vestido camisero de algodón para mujer | VELA",
+   "seo_descripcion": "Vestido camisero de algodón con cinturón y bolsillos. Tallas S a XL. Compra en línea con envío a todo Ecuador. VELA, Riobamba, Ecuador.",
+   "destacado": false,
+   "estado": "activo",
+   "variantes": [
+    {
+     "sku": "P01-S-BEI",
+     "talla": "S",
+     "color": "Beige",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P01-M-BEI",
+     "talla": "M",
+     "color": "Beige",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P01-L-BEI",
+     "talla": "L",
+     "color": "Beige",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P01-XL-BEI",
+     "talla": "XL",
+     "color": "Beige",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P01-S-AZM",
+     "talla": "S",
+     "color": "Azul marino",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P01-M-AZM",
+     "talla": "M",
+     "color": "Azul marino",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P01-L-AZM",
+     "talla": "L",
+     "color": "Azul marino",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P01-XL-AZM",
+     "talla": "XL",
+     "color": "Azul marino",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P01-S-BLA",
+     "talla": "S",
+     "color": "Blanco",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P01-M-BLA",
+     "talla": "M",
+     "color": "Blanco",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P01-L-BLA",
+     "talla": "L",
+     "color": "Blanco",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P01-XL-BLA",
+     "talla": "XL",
+     "color": "Blanco",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    }
+   ],
+   "imagenes": [
+    {
+     "archivo": "p01-vestido-camisero-01.jpg",
+     "orden": 1,
+     "tipo": "principal",
+     "alt": "Vestido camisero celeste a rayas con cinturón blanco, vista plana junto a zapatillas y accesorios",
+     "derechos": false,
+     "autor": "Foto genérica de referencia tomada del material del boceto (no es foto propia)",
+     "base": "/img/p/vestido-camisero-01",
+     "anchos": [
+      480,
+      800
+     ],
+     "ancho": 544,
+     "alto": 731
+    }
+   ],
+   "preguntas": [
+    {
+     "pregunta": "¿Cómo compro este vestido?",
+     "respuesta": "Elige tu talla y color, agrégalo al carrito y completa tu pedido en el checkout con tarjeta o transferencia bancaria. Si tienes dudas de talla, escríbenos por WhatsApp."
+    }
+   ],
+   "pendientes": [],
+   "boceto_pendientes": [
+    "stock",
+    "peso",
+    "derechos de fotos"
+   ]
+  },
+  {
+   "id": "P02",
+   "nombre": "Vestido Cruzado Floral",
+   "slug": "vestido-cruzado-floral",
+   "categoria": "romanticos",
+   "categoria_nombre": "Románticos",
+   "descripcion_corta": "Vestido cruzado con estampado floral y falda de vuelo ligero. El corte abraza la cintura y estiliza la figura con un aire fresco y femenino.",
+   "descripcion_larga": "El corte cruzado abraza la cintura y estiliza la silueta de forma natural, mientras que el estampado floral aporta frescura y feminidad. Es el vestido que resuelve tanto un almuerzo especial como un paseo junto al mar: solo cambia el accesorio y el look se transforma. Tiene lazo a la cintura, falda con vuelo ligero y manga corta con detalle de volado. Su tela de viscosa fluida es de tacto fresco. Combínalo con sandalias planas doradas y aros pequeños, con botas de caña baja y una chaqueta de mezclilla en días frescos, o con alpargatas para el fin de semana.",
+   "precio": 29.99,
+   "precio_anterior": null,
+   "precio_incluye_iva": true,
+   "moneda": "USD",
+   "especificaciones": [
+    "Viscosa fluida de tacto fresco",
+    "corte cruzado con lazo a la cintura",
+    "falda con vuelo ligero",
+    "estampado floral",
+    "manga corta con detalle de volado."
+   ],
+   "peso_kg": null,
+   "dimensiones_cm": [
+    null,
+    null,
+    null
+   ],
+   "cuidados": null,
+   "etiquetas": [
+    "vestido cruzado",
+    "vestido floral",
+    "vestido casual",
+    "vestido para mujer",
+    "Riobamba"
+   ],
+   "seo_titulo": "Vestido cruzado floral para mujer | VELA",
+   "seo_descripcion": "Vestido cruzado con estampado floral, falda de vuelo ligero y tela fluida. Tallas S a XL. Envíos a todo Ecuador. VELA, Riobamba, Ecuador.",
+   "destacado": true,
+   "estado": "activo",
+   "variantes": [
+    {
+     "sku": "P02-S-FRO",
+     "talla": "S",
+     "color": "Floral rosa",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P02-M-FRO",
+     "talla": "M",
+     "color": "Floral rosa",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P02-L-FRO",
+     "talla": "L",
+     "color": "Floral rosa",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P02-XL-FRO",
+     "talla": "XL",
+     "color": "Floral rosa",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P02-S-FVI",
+     "talla": "S",
+     "color": "Floral vino",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P02-M-FVI",
+     "talla": "M",
+     "color": "Floral vino",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P02-L-FVI",
+     "talla": "L",
+     "color": "Floral vino",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P02-XL-FVI",
+     "talla": "XL",
+     "color": "Floral vino",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P02-S-FBL",
+     "talla": "S",
+     "color": "Floral blanco",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P02-M-FBL",
+     "talla": "M",
+     "color": "Floral blanco",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P02-L-FBL",
+     "talla": "L",
+     "color": "Floral blanco",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P02-XL-FBL",
+     "talla": "XL",
+     "color": "Floral blanco",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    }
+   ],
+   "imagenes": [
+    {
+     "archivo": "p02-vestido-cruzado-floral-01.jpg",
+     "orden": 1,
+     "tipo": "principal",
+     "alt": "Mujer con vestido cruzado floral blanco con rosas rojas frente al mar",
+     "derechos": false,
+     "autor": "Foto genérica de referencia tomada del material del boceto (no es foto propia)",
+     "base": "/img/p/vestido-cruzado-floral-01",
+     "anchos": [
+      480,
+      800
+     ],
+     "ancho": 544,
+     "alto": 731
+    }
+   ],
+   "preguntas": [],
+   "pendientes": [],
+   "boceto_pendientes": [
+    "stock",
+    "peso",
+    "derechos de fotos"
+   ]
+  },
+  {
+   "id": "P03",
+   "nombre": "Vestido de Mezclilla",
+   "slug": "vestido-de-mezclilla",
+   "categoria": "casuales",
+   "categoria_nombre": "Casuales",
+   "descripcion_corta": "Vestido de mezclilla suave con elastano, botones frontales y cintura con cordón ajustable. Cómodo para el día y versátil para la noche.",
+   "descripcion_larga": "Elíptico y moderno, el vestido de mezclilla es el comodín del armario. Su denim suave con elastano permite moverse con libertad, y la botonadura frontal metálica permite usarlo abierto como saco sobre un conjunto de crema y negro. Tiene cintura con cordón ajustable y bolsillos en el pecho estilo camisero. De día combina con tenis blancos y gorra; de noche, con tacos de vino y bolso pequeño. Una pieza práctica para quienes buscan un vestido casual que se adapte a distintos momentos del día sin complicaciones.",
+   "precio": 36.99,
+   "precio_anterior": null,
+   "precio_incluye_iva": true,
+   "moneda": "USD",
+   "especificaciones": [
+    "Denim suave con elastano",
+    "botones frontales metálicos",
+    "cintura con cordón ajustable",
+    "bolsillos en el pecho estilo camisero."
+   ],
+   "peso_kg": null,
+   "dimensiones_cm": [
+    null,
+    null,
+    null
+   ],
+   "cuidados": null,
+   "etiquetas": [
+    "vestido de mezclilla",
+    "vestido denim",
+    "vestido casual",
+    "vestido para mujer",
+    "Riobamba"
+   ],
+   "seo_titulo": "Vestido de mezclilla con elastano para mujer | VELA",
+   "seo_descripcion": "Vestido de mezclilla suave con elastano, botones frontales y cintura ajustable. Tallas S a XL. Envíos a todo Ecuador. VELA, Riobamba, Ecuador.",
+   "destacado": false,
+   "estado": "activo",
+   "variantes": [
+    {
+     "sku": "P03-S-DCL",
+     "talla": "S",
+     "color": "Denim claro",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P03-M-DCL",
+     "talla": "M",
+     "color": "Denim claro",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P03-L-DCL",
+     "talla": "L",
+     "color": "Denim claro",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P03-XL-DCL",
+     "talla": "XL",
+     "color": "Denim claro",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P03-S-DAZ",
+     "talla": "S",
+     "color": "Denim azul",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P03-M-DAZ",
+     "talla": "M",
+     "color": "Denim azul",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P03-L-DAZ",
+     "talla": "L",
+     "color": "Denim azul",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P03-XL-DAZ",
+     "talla": "XL",
+     "color": "Denim azul",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    }
+   ],
+   "imagenes": [
+    {
+     "archivo": "p03-vestido-de-mezclilla-01.jpg",
+     "orden": 1,
+     "tipo": "principal",
+     "alt": "Vestido de mezclilla azul con botones frontales y manga corta, vista de frente",
+     "derechos": false,
+     "autor": "Foto genérica de referencia tomada del material del boceto (no es foto propia)",
+     "base": "/img/p/vestido-de-mezclilla-01",
+     "anchos": [
+      480,
+      800
+     ],
+     "ancho": 544,
+     "alto": 731
+    }
+   ],
+   "preguntas": [],
+   "pendientes": [],
+   "boceto_pendientes": [
+    "stock",
+    "peso",
+    "derechos de fotos"
+   ]
+  },
+  {
+   "id": "P04",
+   "nombre": "Vestido Midi de Lino",
+   "slug": "vestido-midi-de-lino",
+   "categoria": "frescos-y-fluidos",
+   "categoria_nombre": "Frescos y fluidos",
+   "descripcion_corta": "Vestido midi de lino 100% natural, transpirable, con tiras finas ajustables y corte al cuerpo. Elegancia relajada para el clima de Ecuador.",
+   "descripcion_larga": "Nuestra pieza estrella. El lino natural es el aliado perfecto para el clima de la Sierra y la Costa: transpira, refracta la luz y gana carácter con cada uso. La silueta midi, con tiras finas ajustables y corte al cuerpo con pinzas suaves, logra ese equilibrio exacto entre refinado y relajado que define a VELA. Es 100% lino natural, de largo midi al tobillo, e incluye bolsillos laterales ocultos. Combínalo con sandalias de cuero natural y una canasta de tela, con una camisa blanca abierta y accesorios dorados, o con un bolero de punto para las tardes frescas de Riobamba.",
+   "precio": 39.99,
+   "precio_anterior": null,
+   "precio_incluye_iva": true,
+   "moneda": "USD",
+   "especificaciones": [
+    "100% lino natural transpirable",
+    "largo midi al tobillo",
+    "tiras finas ajustables",
+    "bolsillos laterales ocultos",
+    "corte al cuerpo con pinzas suaves."
+   ],
+   "peso_kg": null,
+   "dimensiones_cm": [
+    null,
+    null,
+    null
+   ],
+   "cuidados": "Lavado suave en agua fría, secado a la sombra y planchado con la prenda ligeramente húmeda.",
+   "etiquetas": [
+    "vestido de lino",
+    "vestido midi",
+    "vestido casual",
+    "vestido fresco",
+    "Ecuador"
+   ],
+   "seo_titulo": "Vestido midi de lino 100% natural para mujer | VELA",
+   "seo_descripcion": "Vestido midi de lino 100% natural, fresco y transpirable, con tiras ajustables. Tallas S a XL. Envíos a todo Ecuador. VELA, Riobamba, Ecuador.",
+   "destacado": true,
+   "estado": "activo",
+   "variantes": [
+    {
+     "sku": "P04-S-CRU",
+     "talla": "S",
+     "color": "Crudo",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P04-M-CRU",
+     "talla": "M",
+     "color": "Crudo",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P04-L-CRU",
+     "talla": "L",
+     "color": "Crudo",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P04-XL-CRU",
+     "talla": "XL",
+     "color": "Crudo",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P04-S-VSA",
+     "talla": "S",
+     "color": "Verde salvia",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P04-M-VSA",
+     "talla": "M",
+     "color": "Verde salvia",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P04-L-VSA",
+     "talla": "L",
+     "color": "Verde salvia",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P04-XL-VSA",
+     "talla": "XL",
+     "color": "Verde salvia",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P04-S-RPA",
+     "talla": "S",
+     "color": "Rosa palo",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P04-M-RPA",
+     "talla": "M",
+     "color": "Rosa palo",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P04-L-RPA",
+     "talla": "L",
+     "color": "Rosa palo",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P04-XL-RPA",
+     "talla": "XL",
+     "color": "Rosa palo",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    }
+   ],
+   "imagenes": [
+    {
+     "archivo": "p04-vestido-midi-de-lino-01.jpg",
+     "orden": 1,
+     "tipo": "principal",
+     "alt": "Vestido midi gris verdoso de tirantes finos con cintura elástica, vista posterior sobre fondo blanco",
+     "derechos": false,
+     "autor": "Foto genérica de referencia tomada del material del boceto (no es foto propia)",
+     "base": "/img/p/vestido-midi-de-lino-01",
+     "anchos": [
+      480,
+      800
+     ],
+     "ancho": 544,
+     "alto": 731
+    }
+   ],
+   "preguntas": [
+    {
+     "pregunta": "¿Qué talla elijo si estoy entre dos?",
+     "respuesta": "En telas fluidas como el lino, si te gusta más relajado, sube una talla. También puedes escribirnos por WhatsApp y te asesoramos."
+    },
+    {
+     "pregunta": "¿Cómo se lava el vestido de lino?",
+     "respuesta": "Lavado suave en agua fría, secado a la sombra y planchado con la prenda ligeramente húmeda."
+    }
+   ],
+   "pendientes": [],
+   "boceto_pendientes": [
+    "stock",
+    "peso",
+    "derechos de fotos"
+   ]
+  },
+  {
+   "id": "P05",
+   "nombre": "Vestido Ajustado de Punto Rib",
+   "slug": "vestido-ajustado-de-punto-rib",
+   "categoria": "casuales",
+   "categoria_nombre": "Casuales",
+   "descripcion_corta": "Vestido ajustado de punto rib elástico en 4 direcciones, manga corta y largo a la rodilla. No transparenta ni arruga; cómodo todo el día.",
+   "descripcion_larga": "El punto rib de canales finos se adapta al cuerpo marcando la silueta sin apretar. Su elasticidad en cuatro direcciones lo convierte en el vestido más cómodo de la colección: se pone en un minuto y acompaña todo el día, de la oficina a la cena. Tiene manga corta ajustada, largo a la rodilla, no transparenta y no arruga. Para la oficina, combínalo con un saco largo y botines para un look ejecutivo; para salir, con una chaqueta de cuero y botas altas; y para el invierno andino, con una bufanda de lana en tonos crema.",
+   "precio": 27.99,
+   "precio_anterior": null,
+   "precio_incluye_iva": true,
+   "moneda": "USD",
+   "especificaciones": [
+    "Punto rib elástico de canales finos, elasticidad en 4 direcciones",
+    "largo a la rodilla",
+    "manga corta ajustada",
+    "no transparenta y no arruga."
+   ],
+   "peso_kg": null,
+   "dimensiones_cm": [
+    null,
+    null,
+    null
+   ],
+   "cuidados": null,
+   "etiquetas": [
+    "vestido ajustado",
+    "vestido punto rib",
+    "vestido elástico",
+    "vestido casual",
+    "Riobamba"
+   ],
+   "seo_titulo": "Vestido ajustado de punto rib elástico | VELA",
+   "seo_descripcion": "Vestido ajustado de punto rib, elástico en 4 direcciones, no transparenta ni arruga. Tallas S a XL. Envíos a todo Ecuador. VELA, Riobamba.",
+   "destacado": false,
+   "estado": "activo",
+   "variantes": [
+    {
+     "sku": "P05-S-GRT",
+     "talla": "S",
+     "color": "Gris topo",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P05-M-GRT",
+     "talla": "M",
+     "color": "Gris topo",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P05-L-GRT",
+     "talla": "L",
+     "color": "Gris topo",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P05-XL-GRT",
+     "talla": "XL",
+     "color": "Gris topo",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P05-S-NEG",
+     "talla": "S",
+     "color": "Negro",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P05-M-NEG",
+     "talla": "M",
+     "color": "Negro",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P05-L-NEG",
+     "talla": "L",
+     "color": "Negro",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P05-XL-NEG",
+     "talla": "XL",
+     "color": "Negro",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P05-S-VIN",
+     "talla": "S",
+     "color": "Vino",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P05-M-VIN",
+     "talla": "M",
+     "color": "Vino",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P05-L-VIN",
+     "talla": "L",
+     "color": "Vino",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P05-XL-VIN",
+     "talla": "XL",
+     "color": "Vino",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    }
+   ],
+   "imagenes": [
+    {
+     "archivo": "p05-vestido-ajustado-de-punto-rib-01.jpg",
+     "orden": 1,
+     "tipo": "principal",
+     "alt": "Mujer con vestido ajustado de punto rib gris con botones dorados y ribetes blancos",
+     "derechos": false,
+     "autor": "Foto genérica de referencia tomada del material del boceto (no es foto propia)",
+     "base": "/img/p/vestido-ajustado-de-punto-rib-01",
+     "anchos": [
+      480,
+      800
+     ],
+     "ancho": 544,
+     "alto": 731
+    }
+   ],
+   "preguntas": [
+    {
+     "pregunta": "¿Qué talla elijo si estoy entre dos?",
+     "respuesta": "En tejidos elásticos como el punto rib, quédate con tu talla habitual."
+    }
+   ],
+   "pendientes": [],
+   "boceto_pendientes": [
+    "stock",
+    "peso",
+    "derechos de fotos"
+   ]
+  },
+  {
+   "id": "P06",
+   "nombre": "Vestido Bohemio de Niveles",
+   "slug": "vestido-bohemio-de-niveles",
+   "categoria": "frescos-y-fluidos",
+   "categoria_nombre": "Frescos y fluidos",
+   "descripcion_corta": "Vestido bohemio de rayón ligero con falda de tres niveles, mangas abullonadas y cuerpo holgado. Ideal para escapadas al campo y tardes de sol.",
+   "descripcion_larga": "Niveles de tela que se mueven con el viento y un espíritu libre que se siente al ponerlo. El vestido bohemio de niveles es puro romanticismo: mangas suaves, cuerpo holgado y una falda que baila en cada paso. Tiene falda de tres niveles con vuelo amplio, mangas abullonadas con puño suave y cuerpo holgado sin cremalleras. Su tela es de rayón ligero con caída fluida. Es ideal para escapadas al campo, mercados y tardes de sol. Combínalo con sandalias de cuero trenzado y sombrero amplio, con botas de piel y poncho para la feria del pueblo, o con accesorios de oro viejo.",
+   "precio": 34.99,
+   "precio_anterior": null,
+   "precio_incluye_iva": true,
+   "moneda": "USD",
+   "especificaciones": [
+    "Rayón ligero de caída fluida",
+    "falda de tres niveles con vuelo amplio",
+    "mangas abullonadas con puño suave",
+    "cuerpo holgado sin cremalleras."
+   ],
+   "peso_kg": null,
+   "dimensiones_cm": [
+    null,
+    null,
+    null
+   ],
+   "cuidados": null,
+   "etiquetas": [
+    "vestido bohemio",
+    "vestido de niveles",
+    "vestido largo",
+    "vestido casual",
+    "Riobamba"
+   ],
+   "seo_titulo": "Vestido bohemio de niveles para mujer | VELA",
+   "seo_descripcion": "Vestido bohemio de rayón ligero con falda de tres niveles y mangas abullonadas. Tallas S a XL. Envíos a todo Ecuador. VELA, Riobamba, Ecuador.",
+   "destacado": true,
+   "estado": "activo",
+   "variantes": [
+    {
+     "sku": "P06-S-VCA",
+     "talla": "S",
+     "color": "Verde campo",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P06-M-VCA",
+     "talla": "M",
+     "color": "Verde campo",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P06-L-VCA",
+     "talla": "L",
+     "color": "Verde campo",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P06-XL-VCA",
+     "talla": "XL",
+     "color": "Verde campo",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P06-S-ACI",
+     "talla": "S",
+     "color": "Azul cielo",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P06-M-ACI",
+     "talla": "M",
+     "color": "Azul cielo",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P06-L-ACI",
+     "talla": "L",
+     "color": "Azul cielo",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P06-XL-ACI",
+     "talla": "XL",
+     "color": "Azul cielo",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P06-S-BLA",
+     "talla": "S",
+     "color": "Blanco",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P06-M-BLA",
+     "talla": "M",
+     "color": "Blanco",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P06-L-BLA",
+     "talla": "L",
+     "color": "Blanco",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P06-XL-BLA",
+     "talla": "XL",
+     "color": "Blanco",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    }
+   ],
+   "imagenes": [
+    {
+     "archivo": "p06-vestido-bohemio-de-niveles-01.jpg",
+     "orden": 1,
+     "tipo": "principal",
+     "alt": "Mujer con vestido largo verde de niveles y mangas abullonadas, vista de perfil",
+     "derechos": false,
+     "autor": "Foto genérica de referencia tomada del material del boceto (no es foto propia)",
+     "base": "/img/p/vestido-bohemio-de-niveles-01",
+     "anchos": [
+      480,
+      800
+     ],
+     "ancho": 544,
+     "alto": 731
+    }
+   ],
+   "preguntas": [
+    {
+     "pregunta": "¿Qué talla elijo si estoy entre dos?",
+     "respuesta": "En telas fluidas como el rayón, si te gusta más relajado, sube una talla. Si tienes dudas, escríbenos por WhatsApp."
+    }
+   ],
+   "pendientes": [],
+   "boceto_pendientes": [
+    "stock",
+    "peso",
+    "derechos de fotos"
+   ]
+  },
+  {
+   "id": "P07",
+   "nombre": "Vestido Tipo Playera Oversize",
+   "slug": "vestido-tipo-playera-oversize",
+   "categoria": "casuales",
+   "categoria_nombre": "Casuales",
+   "descripcion_corta": "Vestido tipo playera de corte oversize en algodón jersey suave, con cuello redondo reforzado y largo sobre la rodilla. Sencillo y cómodo.",
+   "descripcion_larga": "El más fácil de usar y el que más vas a repetir. Su corte oversize no marca, la tela de algodón es suave y el largo cómodo funciona con tenis, botas o sandalias. Es la definición de elegancia sin esfuerzo: ponértelo y salir como si nada, pero con todo el estilo. Está hecho de algodón jersey de gramaje medio, tiene cuello redondo reforzado y largo sobre la rodilla. Combínalo con tenis y medias altas para un look urbano, con un cinturón ancho para marcar la cintura y cambiar la silueta, o con una chaqueta vaquera anudada en la cintura.",
+   "precio": 24.99,
+   "precio_anterior": null,
+   "precio_incluye_iva": true,
+   "moneda": "USD",
+   "especificaciones": [
+    "Algodón jersey de gramaje medio",
+    "corte oversize relajado",
+    "largo sobre la rodilla",
+    "cuello redondo reforzado."
+   ],
+   "peso_kg": null,
+   "dimensiones_cm": [
+    null,
+    null,
+    null
+   ],
+   "cuidados": null,
+   "etiquetas": [
+    "vestido oversize",
+    "vestido tipo playera",
+    "vestido cómodo",
+    "vestido casual",
+    "Riobamba"
+   ],
+   "seo_titulo": "Vestido tipo playera oversize de algodón | VELA",
+   "seo_descripcion": "Vestido tipo playera oversize en algodón jersey suave, cómodo y fácil de combinar. Tallas S a XL. Compra en línea con envío a todo Ecuador. VELA, Riobamba.",
+   "destacado": false,
+   "estado": "activo",
+   "variantes": [
+    {
+     "sku": "P07-S-VOL",
+     "talla": "S",
+     "color": "Verde oliva",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P07-M-VOL",
+     "talla": "M",
+     "color": "Verde oliva",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P07-L-VOL",
+     "talla": "L",
+     "color": "Verde oliva",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P07-XL-VOL",
+     "talla": "XL",
+     "color": "Verde oliva",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P07-S-NEG",
+     "talla": "S",
+     "color": "Negro",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P07-M-NEG",
+     "talla": "M",
+     "color": "Negro",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P07-L-NEG",
+     "talla": "L",
+     "color": "Negro",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P07-XL-NEG",
+     "talla": "XL",
+     "color": "Negro",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P07-S-CRE",
+     "talla": "S",
+     "color": "Crema",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P07-M-CRE",
+     "talla": "M",
+     "color": "Crema",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P07-L-CRE",
+     "talla": "L",
+     "color": "Crema",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P07-XL-CRE",
+     "talla": "XL",
+     "color": "Crema",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    }
+   ],
+   "imagenes": [
+    {
+     "archivo": "p07-vestido-tipo-playera-oversize-01.jpg",
+     "orden": 1,
+     "tipo": "principal",
+     "alt": "Mujer con vestido tipo playera oversize color gris oliva y zapatillas, vista de frente",
+     "derechos": false,
+     "autor": "Foto genérica de referencia tomada del material del boceto (no es foto propia)",
+     "base": "/img/p/vestido-tipo-playera-oversize-01",
+     "anchos": [
+      480,
+      800
+     ],
+     "ancho": 544,
+     "alto": 731
+    }
+   ],
+   "preguntas": [],
+   "pendientes": [],
+   "boceto_pendientes": [
+    "stock",
+    "peso",
+    "derechos de fotos"
+   ]
+  },
+  {
+   "id": "P08",
+   "nombre": "Vestido Slip Dress de Satén",
+   "slug": "vestido-slip-dress-de-saten",
+   "categoria": "elegantes",
+   "categoria_nombre": "Elegantes",
+   "descripcion_corta": "Slip dress de satén con brillo suave, tiras finas ajustables y escote en V drapeado. Del brunch a la noche con solo cambiar los accesorios.",
+   "descripcion_larga": "El slip dress de satén tiene ese brillo líquido que eleva cualquier ocasión. Sus tiras finas son ajustables, el escote en V es drapeado y la caída se desliza sobre el cuerpo, con un corte al cuerpo y leve sesgo. Úsalo de día con una camiseta básica debajo y tenis, o de noche con tacones y aros de oro; con un cárdigan de punto en tonos crema se logra un look suave. Este modelo se trabaja bajo pedido. Es una pieza versátil para quienes quieren un vestido que funcione desde el brunch hasta la noche sin cambiarse.",
+   "precio": 31.99,
+   "precio_anterior": null,
+   "precio_incluye_iva": true,
+   "moneda": "USD",
+   "especificaciones": [
+    "Satén con brillo suave",
+    "tiras finas ajustables",
+    "escote en V con drapeado",
+    "corte al cuerpo con leve sesgo."
+   ],
+   "peso_kg": null,
+   "dimensiones_cm": [
+    null,
+    null,
+    null
+   ],
+   "cuidados": null,
+   "etiquetas": [
+    "slip dress",
+    "vestido de satén",
+    "vestido de noche",
+    "vestido casual",
+    "Riobamba"
+   ],
+   "seo_titulo": "Slip dress de satén para mujer | VELA",
+   "seo_descripcion": "Slip dress de satén con tiras ajustables y escote en V drapeado. Disponible bajo pedido. Compra en línea con envío a todo Ecuador. VELA, Riobamba, Ecuador.",
+   "destacado": false,
+   "estado": "activo",
+   "variantes": [
+    {
+     "sku": "P08-S-NSA",
+     "talla": "S",
+     "color": "Negro satén",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P08-M-NSA",
+     "talla": "M",
+     "color": "Negro satén",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P08-L-NSA",
+     "talla": "L",
+     "color": "Negro satén",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P08-XL-NSA",
+     "talla": "XL",
+     "color": "Negro satén",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P08-S-VIN",
+     "talla": "S",
+     "color": "Vino",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P08-M-VIN",
+     "talla": "M",
+     "color": "Vino",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P08-L-VIN",
+     "talla": "L",
+     "color": "Vino",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P08-XL-VIN",
+     "talla": "XL",
+     "color": "Vino",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P08-S-CRE",
+     "talla": "S",
+     "color": "Crema",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P08-M-CRE",
+     "talla": "M",
+     "color": "Crema",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P08-L-CRE",
+     "talla": "L",
+     "color": "Crema",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P08-XL-CRE",
+     "talla": "XL",
+     "color": "Crema",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    }
+   ],
+   "imagenes": [
+    {
+     "archivo": "p08-vestido-slip-dress-de-saten-01.jpg",
+     "orden": 1,
+     "tipo": "principal",
+     "alt": "Mujer con slip dress de satén negro sentada con cárdigan beige",
+     "derechos": false,
+     "autor": "Foto genérica de referencia tomada del material del boceto (no es foto propia)",
+     "base": "/img/p/vestido-slip-dress-de-saten-01",
+     "anchos": [
+      480,
+      800
+     ],
+     "ancho": 544,
+     "alto": 731
+    }
+   ],
+   "preguntas": [],
+   "pendientes": [],
+   "boceto_pendientes": [
+    "stock",
+    "peso",
+    "derechos de fotos"
+   ]
+  },
+  {
+   "id": "P09",
+   "nombre": "Vestido Midi de Lunares",
+   "slug": "vestido-midi-de-lunares",
+   "categoria": "romanticos",
+   "categoria_nombre": "Románticos",
+   "descripcion_corta": "Vestido midi de lunares con mangas de volado en capas, falda con vuelo y forro, y cintura elástica oculta. Clásico, vaporoso y atemporal.",
+   "descripcion_larga": "Hay clásicos que nunca fallan y los lunares son uno de ellos. Este midi de silueta vaporosa con mangas de volado combina nostalgia y actualidad: la tela liviana, con caída aireada, te acompaña de la reunión de trabajo al brindis de la tarde. Tiene estampado de lunares atemporal, mangas con volado en capas, falda midi con vuelo y forro, y cintura elástica oculta en la espalda. Combínalo con zapatos de tacón bajo y bolso rígido para un look retro elegante, con sandalias rojas para un toque audaz, o con un abrigo corto crema en la temporada fría.",
+   "precio": 33.99,
+   "precio_anterior": null,
+   "precio_incluye_iva": true,
+   "moneda": "USD",
+   "especificaciones": [
+    "Tela liviana de caída aireada",
+    "estampado de lunares",
+    "mangas con volado en capas",
+    "falda midi con vuelo y forro",
+    "cintura elástica oculta en la espalda."
+   ],
+   "peso_kg": null,
+   "dimensiones_cm": [
+    null,
+    null,
+    null
+   ],
+   "cuidados": null,
+   "etiquetas": [
+    "vestido de lunares",
+    "vestido midi",
+    "vestido elegante",
+    "vestido casual",
+    "Riobamba"
+   ],
+   "seo_titulo": "Vestido midi de lunares para mujer | VELA",
+   "seo_descripcion": "Vestido midi de lunares con mangas de volado, falda con vuelo y forro. Tallas S a XL. Compra en línea con envío a todo Ecuador. VELA, Riobamba, Ecuador.",
+   "destacado": true,
+   "estado": "activo",
+   "variantes": [
+    {
+     "sku": "P09-S-NLU",
+     "talla": "S",
+     "color": "Negro con lunares",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P09-M-NLU",
+     "talla": "M",
+     "color": "Negro con lunares",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P09-L-NLU",
+     "talla": "L",
+     "color": "Negro con lunares",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P09-XL-NLU",
+     "talla": "XL",
+     "color": "Negro con lunares",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P09-S-BLU",
+     "talla": "S",
+     "color": "Blanco con lunares",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P09-M-BLU",
+     "talla": "M",
+     "color": "Blanco con lunares",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P09-L-BLU",
+     "talla": "L",
+     "color": "Blanco con lunares",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P09-XL-BLU",
+     "talla": "XL",
+     "color": "Blanco con lunares",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    }
+   ],
+   "imagenes": [
+    {
+     "archivo": "p09-vestido-midi-de-lunares-01.jpg",
+     "orden": 1,
+     "tipo": "principal",
+     "alt": "Mujer con vestido midi negro de textura de lunares en un pasillo de piedra",
+     "derechos": false,
+     "autor": "Foto genérica de referencia tomada del material del boceto (no es foto propia)",
+     "base": "/img/p/vestido-midi-de-lunares-01",
+     "anchos": [
+      480,
+      800
+     ],
+     "ancho": 544,
+     "alto": 731
+    }
+   ],
+   "preguntas": [],
+   "pendientes": [],
+   "boceto_pendientes": [
+    "stock",
+    "peso",
+    "derechos de fotos"
+   ]
+  },
+  {
+   "id": "P10",
+   "nombre": "Vestido Smock",
+   "slug": "vestido-smock",
+   "categoria": "frescos-y-fluidos",
+   "categoria_nombre": "Frescos y fluidos",
+   "descripcion_corta": "Vestido smock con frunces en cuerpo y mangas, falda de volados en niveles y holgura cómoda sin ajustes. Delicado, fresco y romántico.",
+   "descripcion_larga": "El smock es pura delicadeza: frunces que dan textura, volados que enmarcan y una holgura que abraza sin apretar. Su corte cae igual de bien en cada silueta y su tela fresca lo hace ideal para el calor, sin perder nunca el aire romántico que lo distingue. Tiene frunces smock en el cuerpo y las mangas, falda con volados en niveles y una holgura cómoda sin ajustes. Combínalo con sandalias de tiras y un hair clip dorado, con botas blancas para un look romántico moderno, o con una cesta pequeña y aros de perlas para almuerzos de fin de semana.",
+   "precio": 35.99,
+   "precio_anterior": null,
+   "precio_incluye_iva": true,
+   "moneda": "USD",
+   "especificaciones": [
+    "Algodón-volado liviano",
+    "frunces smock en cuerpo y mangas",
+    "falda con volados en niveles",
+    "holgura cómoda sin ajustes."
+   ],
+   "peso_kg": null,
+   "dimensiones_cm": [
+    null,
+    null,
+    null
+   ],
+   "cuidados": null,
+   "etiquetas": [
+    "vestido smock",
+    "vestido de volados",
+    "vestido romántico",
+    "vestido fresco",
+    "Riobamba"
+   ],
+   "seo_titulo": "Vestido smock con volados para mujer | VELA",
+   "seo_descripcion": "Vestido smock con frunces y volados en niveles, fresco y de holgura cómoda. Tallas S a XL. Envíos a todo Ecuador. VELA, Riobamba, Ecuador.",
+   "destacado": false,
+   "estado": "activo",
+   "variantes": [
+    {
+     "sku": "P10-S-RPA",
+     "talla": "S",
+     "color": "Rosa palo",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P10-M-RPA",
+     "talla": "M",
+     "color": "Rosa palo",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P10-L-RPA",
+     "talla": "L",
+     "color": "Rosa palo",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P10-XL-RPA",
+     "talla": "XL",
+     "color": "Rosa palo",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P10-S-BLA",
+     "talla": "S",
+     "color": "Blanco",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P10-M-BLA",
+     "talla": "M",
+     "color": "Blanco",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P10-L-BLA",
+     "talla": "L",
+     "color": "Blanco",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P10-XL-BLA",
+     "talla": "XL",
+     "color": "Blanco",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P10-S-ACL",
+     "talla": "S",
+     "color": "Azul claro",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P10-M-ACL",
+     "talla": "M",
+     "color": "Azul claro",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P10-L-ACL",
+     "talla": "L",
+     "color": "Azul claro",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P10-XL-ACL",
+     "talla": "XL",
+     "color": "Azul claro",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    }
+   ],
+   "imagenes": [
+    {
+     "archivo": "p10-vestido-smock-01.jpg",
+     "orden": 1,
+     "tipo": "principal",
+     "alt": "Mujer con vestido rosa palo de volados escalonados sentada sobre rocas",
+     "derechos": false,
+     "autor": "Foto genérica de referencia tomada del material del boceto (no es foto propia)",
+     "base": "/img/p/vestido-smock-01",
+     "anchos": [
+      480,
+      800
+     ],
+     "ancho": 544,
+     "alto": 731
+    }
+   ],
+   "preguntas": [],
+   "pendientes": [],
+   "boceto_pendientes": [
+    "stock",
+    "peso",
+    "derechos de fotos"
+   ]
+  },
+  {
+   "id": "P11",
+   "nombre": "Vestido Perla",
+   "slug": "vestido-perla",
+   "categoria": "elegantes",
+   "categoria_nombre": "Elegantes",
+   "descripcion_corta": "Vestido Perla azul marino de escote cuadrado, mangas abullonadas y falda con vuelo. Un clásico femenino para salidas, almuerzos y reuniones.",
+   "descripcion_larga": "El vestido Perla es de esos que se eligen sin pensarlo dos veces. Su escote cuadrado enmarca el rostro, las mangas abullonadas le dan un aire romántico y la falda con vuelo acompaña cada paso con movimiento. El azul marino lo vuelve fácil de combinar y elegante a cualquier hora. De día queda bien con sandalias planas y un bolso de mano claro; para la tarde, con tacón bajo y aros dorados. Es una pieza pensada para salidas, almuerzos especiales y reuniones informales, con la comodidad de un vestido corto que no necesita mucho más para verse completo.",
+   "precio": 32.99,
+   "precio_anterior": null,
+   "precio_incluye_iva": true,
+   "moneda": "USD",
+   "especificaciones": [
+    "Escote cuadrado",
+    "mangas cortas abullonadas",
+    "cintura marcada",
+    "falda corta con vuelo. (Tela y medidas por confirmar.)"
+   ],
+   "peso_kg": null,
+   "dimensiones_cm": [
+    null,
+    null,
+    null
+   ],
+   "cuidados": null,
+   "etiquetas": [
+    "vestido azul marino",
+    "vestido con vuelo",
+    "escote cuadrado",
+    "mangas abullonadas",
+    "vestido para mujer"
+   ],
+   "seo_titulo": "Vestido Perla azul marino con mangas abullonadas | VELA",
+   "seo_descripcion": "Vestido Perla azul marino con escote cuadrado, mangas abullonadas y falda con vuelo. Tallas S a XL. Envíos a todo Ecuador.",
+   "destacado": true,
+   "estado": "activo",
+   "variantes": [
+    {
+     "sku": "P11-S-AZM",
+     "talla": "S",
+     "color": "Azul marino",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P11-M-AZM",
+     "talla": "M",
+     "color": "Azul marino",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P11-L-AZM",
+     "talla": "L",
+     "color": "Azul marino",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P11-XL-AZM",
+     "talla": "XL",
+     "color": "Azul marino",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    }
+   ],
+   "imagenes": [
+    {
+     "archivo": "p11-vestido-perla-01.jpg",
+     "orden": 1,
+     "tipo": "principal",
+     "alt": "Mujer con vestido corto azul marino de escote cuadrado, mangas abullonadas y falda con vuelo, de frente",
+     "derechos": false,
+     "autor": "Foto genérica de referencia tomada del material del boceto (no es foto propia)",
+     "base": "/img/p/vestido-perla-01",
+     "anchos": [
+      480,
+      800
+     ],
+     "ancho": 526,
+     "alto": 650
+    }
+   ],
+   "preguntas": [],
+   "pendientes": [],
+   "boceto_pendientes": [
+    "stock",
+    "peso",
+    "derechos de fotos"
+   ]
+  },
+  {
+   "id": "P12",
+   "nombre": "Vestido Zoe",
+   "slug": "vestido-zoe",
+   "categoria": "romanticos",
+   "categoria_nombre": "Románticos",
+   "descripcion_corta": "Vestido Zoe verde oliva de corte cruzado, lazo en la cintura y mangas abullonadas. Fresco y juvenil, con una abertura que da movimiento.",
+   "descripcion_larga": "Zoe es el vestido cruzado de la colección: un escote en V que estiliza, un lazo lateral que marca la cintura y mangas abullonadas con puño elástico que le dan un aire juvenil. La falda corta tiene una abertura delantera que acompaña el paso con naturalidad. El verde oliva es un tono suave que combina con blanco, crema, camel y dorado. Úsalo con sandalias de tiras y un bolso pequeño para el fin de semana, o con botines y una chaqueta corta en los días frescos de la Sierra. Un vestido para salidas casuales que se siente cómodo todo el día.",
+   "precio": 29.99,
+   "precio_anterior": null,
+   "precio_incluye_iva": true,
+   "moneda": "USD",
+   "especificaciones": [
+    "Corte cruzado tipo wrap",
+    "escote en V",
+    "lazo en la cintura",
+    "mangas abullonadas con puño",
+    "falda corta con abertura. (Tela y medidas por confirmar.)"
+   ],
+   "peso_kg": null,
+   "dimensiones_cm": [
+    null,
+    null,
+    null
+   ],
+   "cuidados": null,
+   "etiquetas": [
+    "vestido cruzado",
+    "vestido wrap",
+    "vestido verde oliva",
+    "mangas abullonadas",
+    "vestido juvenil"
+   ],
+   "seo_titulo": "Vestido Zoe cruzado verde oliva con lazo | VELA",
+   "seo_descripcion": "Vestido Zoe cruzado en verde oliva, con lazo en la cintura y mangas abullonadas. Tallas S a XL. Compra en línea en VELA, Ecuador.",
+   "destacado": false,
+   "estado": "activo",
+   "variantes": [
+    {
+     "sku": "P12-S-VOL",
+     "talla": "S",
+     "color": "Verde oliva",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P12-M-VOL",
+     "talla": "M",
+     "color": "Verde oliva",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P12-L-VOL",
+     "talla": "L",
+     "color": "Verde oliva",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P12-XL-VOL",
+     "talla": "XL",
+     "color": "Verde oliva",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    }
+   ],
+   "imagenes": [
+    {
+     "archivo": "p12-vestido-zoe-01.jpg",
+     "orden": 1,
+     "tipo": "principal",
+     "alt": "Mujer con vestido cruzado verde oliva, lazo en la cintura y mangas abullonadas, con bolso blanco",
+     "derechos": false,
+     "autor": "Foto genérica de referencia tomada del material del boceto (no es foto propia)",
+     "base": "/img/p/vestido-zoe-01",
+     "anchos": [
+      480,
+      800
+     ],
+     "ancho": 526,
+     "alto": 650
+    }
+   ],
+   "preguntas": [],
+   "pendientes": [],
+   "boceto_pendientes": [
+    "stock",
+    "peso",
+    "derechos de fotos"
+   ]
+  },
+  {
+   "id": "P13",
+   "nombre": "Vestido Mía",
+   "slug": "vestido-mia",
+   "categoria": "romanticos",
+   "categoria_nombre": "Románticos",
+   "descripcion_corta": "Vestido Mía con estampado floral rosa sobre fondo crema, escote corazón, mangas abullonadas y falda con vuelo. Romántico y alegre.",
+   "descripcion_larga": "Mía es el vestido más romántico de VELA. Su estampado de flores rosadas sobre fondo crema, el escote corazón y las mangas abullonadas crean una silueta delicada que se completa con una falda amplia con vuelo. Es perfecto para paseos, almuerzos en familia, cumpleaños y encuentros con amigas. Combínalo con sandalias nude y un bolso de mimbre para el día, o con tacón bajo y aretes pequeños para la tarde. Si quieres un look más relajado, agrégale una chaqueta de mezclilla y tenis blancos. Un vestido que transmite alegría sin perder elegancia.",
+   "precio": 34.99,
+   "precio_anterior": null,
+   "precio_incluye_iva": true,
+   "moneda": "USD",
+   "especificaciones": [
+    "Estampado floral",
+    "escote corazón",
+    "mangas cortas abullonadas",
+    "cintura marcada",
+    "falda corta con vuelo. (Tela y medidas por confirmar.)"
+   ],
+   "peso_kg": null,
+   "dimensiones_cm": [
+    null,
+    null,
+    null
+   ],
+   "cuidados": null,
+   "etiquetas": [
+    "vestido floral",
+    "vestido romántico",
+    "escote corazón",
+    "vestido con vuelo",
+    "vestido para mujer"
+   ],
+   "seo_titulo": "Vestido Mía floral con escote corazón | VELA",
+   "seo_descripcion": "Vestido Mía con estampado floral rosa, escote corazón y mangas abullonadas. Tallas S a XL. Compra en línea en VELA, Ecuador.",
+   "destacado": false,
+   "estado": "activo",
+   "variantes": [
+    {
+     "sku": "P13-S-FRO",
+     "talla": "S",
+     "color": "Floral rosa",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P13-M-FRO",
+     "talla": "M",
+     "color": "Floral rosa",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P13-L-FRO",
+     "talla": "L",
+     "color": "Floral rosa",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P13-XL-FRO",
+     "talla": "XL",
+     "color": "Floral rosa",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    }
+   ],
+   "imagenes": [
+    {
+     "archivo": "p13-vestido-mia-01.jpg",
+     "orden": 1,
+     "tipo": "principal",
+     "alt": "Mujer con vestido corto de flores rosadas sobre fondo crema, escote corazón y mangas abullonadas",
+     "derechos": false,
+     "autor": "Foto genérica de referencia tomada del material del boceto (no es foto propia)",
+     "base": "/img/p/vestido-mia-01",
+     "anchos": [
+      480,
+      800
+     ],
+     "ancho": 526,
+     "alto": 650
+    }
+   ],
+   "preguntas": [],
+   "pendientes": [],
+   "boceto_pendientes": [
+    "stock",
+    "peso",
+    "derechos de fotos"
+   ]
+  },
+  {
+   "id": "P14",
+   "nombre": "Vestido Alma",
+   "slug": "vestido-alma",
+   "categoria": "elegantes",
+   "categoria_nombre": "Elegantes",
+   "descripcion_corta": "Vestido Alma color vino de un solo hombro, corte al cuerpo y abertura lateral. Elegante y moderno para cenas, eventos y salidas especiales.",
+   "descripcion_larga": "Alma es el vestido de las noches especiales. Su escote asimétrico de un solo hombro, el corte al cuerpo con frunce lateral y la abertura en la falda crean una silueta elegante y moderna. El color vino es uno de los tonos insignia de VELA: profundo, cálido y favorecedor en todos los tonos de piel. Combínalo con sandalias de tacón, un clutch dorado y aros discretos para una cena o un evento; con botines negros y una chaqueta de cuero logras un look más urbano. Es una pieza que se lleva con seguridad y que no necesita mucho para destacar.",
+   "precio": 24.99,
+   "precio_anterior": null,
+   "precio_incluye_iva": true,
+   "moneda": "USD",
+   "especificaciones": [
+    "Escote asimétrico de un solo hombro",
+    "corte al cuerpo",
+    "frunce lateral en la cintura",
+    "falda midi con abertura. (Tela y medidas por confirmar.)"
+   ],
+   "peso_kg": null,
+   "dimensiones_cm": [
+    null,
+    null,
+    null
+   ],
+   "cuidados": null,
+   "etiquetas": [
+    "vestido vino",
+    "vestido un hombro",
+    "vestido elegante",
+    "vestido de noche",
+    "vestido para mujer"
+   ],
+   "seo_titulo": "Vestido Alma vino de un solo hombro | VELA",
+   "seo_descripcion": "Vestido Alma color vino de un solo hombro, corte al cuerpo y abertura lateral. Tallas S a XL. Envíos a todo el Ecuador.",
+   "destacado": true,
+   "estado": "activo",
+   "variantes": [
+    {
+     "sku": "P14-S-VIN",
+     "talla": "S",
+     "color": "Vino",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P14-M-VIN",
+     "talla": "M",
+     "color": "Vino",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P14-L-VIN",
+     "talla": "L",
+     "color": "Vino",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P14-XL-VIN",
+     "talla": "XL",
+     "color": "Vino",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    }
+   ],
+   "imagenes": [
+    {
+     "archivo": "p14-vestido-alma-01.jpg",
+     "orden": 1,
+     "tipo": "principal",
+     "alt": "Mujer con vestido color vino de un solo hombro, ajustado y con abertura lateral, con bolso claro",
+     "derechos": false,
+     "autor": "Foto genérica de referencia tomada del material del boceto (no es foto propia)",
+     "base": "/img/p/vestido-alma-01",
+     "anchos": [
+      480,
+      800
+     ],
+     "ancho": 526,
+     "alto": 650
+    }
+   ],
+   "preguntas": [],
+   "pendientes": [],
+   "boceto_pendientes": [
+    "stock",
+    "peso",
+    "derechos de fotos"
+   ]
+  },
+  {
+   "id": "P15",
+   "nombre": "Vestido Violeta",
+   "slug": "vestido-violeta",
+   "categoria": "frescos-y-fluidos",
+   "categoria_nombre": "Frescos y fluidos",
+   "descripcion_corta": "Vestido Violeta lila de tirantes, cuerpo entallado y falda larga de niveles. Fresco y ligero para días de sol, paseos y reuniones.",
+   "descripcion_larga": "Violeta es puro movimiento. Su cuerpo entallado con tirantes finos y escote suave da paso a una falda larga de varios niveles que se mueve con cada paso. El color lila aporta frescura y luz, ideal para los días de sol, los paseos y las reuniones al aire libre. Úsalo con sandalias planas y un sombrero de ala ancha para un plan de campo, o con sandalias de tacón bajo y accesorios dorados para un evento de día. En la tarde fresca, un cárdigan crema completa el look. Un vestido que se siente ligero y se ve especial.",
+   "precio": 24.99,
+   "precio_anterior": null,
+   "precio_incluye_iva": true,
+   "moneda": "USD",
+   "especificaciones": [
+    "Tirantes finos",
+    "cuerpo entallado",
+    "falda larga de niveles con vuelo. (Tela y medidas por confirmar.)"
+   ],
+   "peso_kg": null,
+   "dimensiones_cm": [
+    null,
+    null,
+    null
+   ],
+   "cuidados": null,
+   "etiquetas": [
+    "vestido lila",
+    "vestido largo",
+    "falda de niveles",
+    "vestido de tirantes",
+    "vestido fresco"
+   ],
+   "seo_titulo": "Vestido Violeta lila largo de niveles | VELA",
+   "seo_descripcion": "Vestido Violeta lila de tirantes con falda larga de niveles, fresco y ligero. Tallas S a XL. Compra en línea en VELA, Ecuador.",
+   "destacado": false,
+   "estado": "activo",
+   "variantes": [
+    {
+     "sku": "P15-S-LIL",
+     "talla": "S",
+     "color": "Lila",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P15-M-LIL",
+     "talla": "M",
+     "color": "Lila",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P15-L-LIL",
+     "talla": "L",
+     "color": "Lila",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P15-XL-LIL",
+     "talla": "XL",
+     "color": "Lila",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    }
+   ],
+   "imagenes": [
+    {
+     "archivo": "p15-vestido-violeta-01.jpg",
+     "orden": 1,
+     "tipo": "principal",
+     "alt": "Mujer con vestido largo lila de tirantes y falda de varios niveles, de frente",
+     "derechos": false,
+     "autor": "Foto genérica de referencia tomada del material del boceto (no es foto propia)",
+     "base": "/img/p/vestido-violeta-01",
+     "anchos": [
+      480,
+      800
+     ],
+     "ancho": 526,
+     "alto": 650
+    }
+   ],
+   "preguntas": [],
+   "pendientes": [],
+   "boceto_pendientes": [
+    "stock",
+    "peso",
+    "derechos de fotos"
+   ]
+  },
+  {
+   "id": "P16",
+   "nombre": "Vestido Lía",
+   "slug": "vestido-lia",
+   "categoria": "elegantes",
+   "categoria_nombre": "Elegantes",
+   "descripcion_corta": "Vestido Lía negro de escote cuadrado, mangas abullonadas y botones al frente. Entallado y corto: el básico elegante que combina con todo.",
+   "descripcion_larga": "Lía es el vestido negro que toda mujer necesita. Su escote cuadrado y sus mangas abullonadas le dan un toque romántico, mientras que la línea de botones al frente y el corte entallado lo mantienen limpio y moderno. Es corto, cómodo y funciona igual en la oficina que en una cena. Combínalo con mocasines y un blazer crema para el trabajo, con tacones y un bolso estructurado para la noche, o con tenis blancos para un plan de fin de semana. Un básico elegante que se adapta a tu día y que vas a usar una y otra vez.",
+   "precio": 27.99,
+   "precio_anterior": null,
+   "precio_incluye_iva": true,
+   "moneda": "USD",
+   "especificaciones": [
+    "Escote cuadrado",
+    "mangas cortas abullonadas",
+    "botones al frente",
+    "corte entallado",
+    "largo corto. (Tela y medidas por confirmar.)"
+   ],
+   "peso_kg": null,
+   "dimensiones_cm": [
+    null,
+    null,
+    null
+   ],
+   "cuidados": null,
+   "etiquetas": [
+    "vestido negro",
+    "escote cuadrado",
+    "mangas abullonadas",
+    "vestido entallado",
+    "vestido básico"
+   ],
+   "seo_titulo": "Vestido Lía negro de escote cuadrado | VELA",
+   "seo_descripcion": "Vestido Lía negro de escote cuadrado, mangas abullonadas y botones al frente. Tallas S a XL. Compra en línea en VELA, Ecuador.",
+   "destacado": false,
+   "estado": "activo",
+   "variantes": [
+    {
+     "sku": "P16-S-NEG",
+     "talla": "S",
+     "color": "Negro",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P16-M-NEG",
+     "talla": "M",
+     "color": "Negro",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P16-L-NEG",
+     "talla": "L",
+     "color": "Negro",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P16-XL-NEG",
+     "talla": "XL",
+     "color": "Negro",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    }
+   ],
+   "imagenes": [
+    {
+     "archivo": "p16-vestido-lia-01.jpg",
+     "orden": 1,
+     "tipo": "principal",
+     "alt": "Mujer con vestido corto negro de escote cuadrado, mangas abullonadas y botones, con bolso negro",
+     "derechos": false,
+     "autor": "Foto genérica de referencia tomada del material del boceto (no es foto propia)",
+     "base": "/img/p/vestido-lia-01",
+     "anchos": [
+      480,
+      800
+     ],
+     "ancho": 526,
+     "alto": 622
+    }
+   ],
+   "preguntas": [],
+   "pendientes": [],
+   "boceto_pendientes": [
+    "stock",
+    "peso",
+    "derechos de fotos"
+   ]
+  },
+  {
+   "id": "P17",
+   "nombre": "Conjunto Camila",
+   "slug": "conjunto-camila",
+   "categoria": "conjuntos-y-enterizos",
+   "categoria_nombre": "Conjuntos y enterizos",
+   "descripcion_corta": "Conjunto Camila crema: top corto de manga larga con abertura en el escote y pantalón ancho de tiro alto con cinturón. Moderno y versátil.",
+   "descripcion_larga": "Camila es el conjunto de dos piezas de VELA. El top corto de manga larga tiene un cuello alto con abertura en el escote que le da un detalle moderno, y el pantalón de tiro alto y pierna ancha, con cinturón de hebilla, estiliza la figura. El color crema transmite calma y elegancia, y combina con dorado, camel y negro. Úsalo completo con sandalias de tacón y un bolso de mimbre para un almuerzo, o separa las piezas: el pantalón con una blusa negra para la oficina y el top con jeans para el fin de semana. Dos prendas que multiplican tus opciones.",
+   "precio": 33.99,
+   "precio_anterior": null,
+   "precio_incluye_iva": true,
+   "moneda": "USD",
+   "especificaciones": [
+    "Dos piezas: top corto de manga larga con abertura en el escote y pantalón ancho de tiro alto con cinturón. (Tela y medidas por confirmar.)"
+   ],
+   "peso_kg": null,
+   "dimensiones_cm": [
+    null,
+    null,
+    null
+   ],
+   "cuidados": null,
+   "etiquetas": [
+    "conjunto crema",
+    "conjunto de dos piezas",
+    "pantalón ancho",
+    "top corto",
+    "conjunto para mujer"
+   ],
+   "seo_titulo": "Conjunto Camila crema: top y pantalón ancho | VELA",
+   "seo_descripcion": "Conjunto Camila crema de top corto y pantalón ancho de tiro alto con cinturón. Tallas S a XL. Compra en línea en VELA, Ecuador.",
+   "destacado": false,
+   "estado": "activo",
+   "variantes": [
+    {
+     "sku": "P17-S-CRE",
+     "talla": "S",
+     "color": "Crema",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P17-M-CRE",
+     "talla": "M",
+     "color": "Crema",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P17-L-CRE",
+     "talla": "L",
+     "color": "Crema",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P17-XL-CRE",
+     "talla": "XL",
+     "color": "Crema",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    }
+   ],
+   "imagenes": [
+    {
+     "archivo": "p17-conjunto-camila-01.jpg",
+     "orden": 1,
+     "tipo": "principal",
+     "alt": "Mujer con conjunto crema de top corto de manga larga y pantalón ancho con cinturón, con bolso de mimbre",
+     "derechos": false,
+     "autor": "Foto genérica de referencia tomada del material del boceto (no es foto propia)",
+     "base": "/img/p/conjunto-camila-01",
+     "anchos": [
+      480,
+      800
+     ],
+     "ancho": 526,
+     "alto": 622
+    }
+   ],
+   "preguntas": [],
+   "pendientes": [],
+   "boceto_pendientes": [
+    "stock",
+    "peso",
+    "derechos de fotos"
+   ]
+  },
+  {
+   "id": "P18",
+   "nombre": "Vestido Aurora",
+   "slug": "vestido-aurora",
+   "categoria": "romanticos",
+   "categoria_nombre": "Románticos",
+   "descripcion_corta": "Vestido Aurora verde oliva de hombros descubiertos con volante, lazo en la cintura y falda de volantes en niveles. Femenino y fresco.",
+   "descripcion_larga": "Aurora tiene todo lo que hace especial a un vestido romántico: un escote de hombros descubiertos con volante, un lazo que marca la cintura y una falda corta con volantes en niveles que se mueve con gracia. El verde oliva le da un aire natural y fresco, perfecto para paseos, cumpleaños y reuniones de día. Combínalo con sandalias planas y un bolso blanco, o con alpargatas y un sombrero para un plan al aire libre. En las tardes frescas, una chaqueta corta de mezclilla completa el look. Un vestido femenino que se siente tan bien como se ve.",
+   "precio": 28.99,
+   "precio_anterior": null,
+   "precio_incluye_iva": true,
+   "moneda": "USD",
+   "especificaciones": [
+    "Escote de hombros descubiertos con volante",
+    "lazo en la cintura",
+    "falda corta con volantes en niveles. (Tela y medidas por confirmar.)"
+   ],
+   "peso_kg": null,
+   "dimensiones_cm": [
+    null,
+    null,
+    null
+   ],
+   "cuidados": null,
+   "etiquetas": [
+    "vestido hombros descubiertos",
+    "vestido de volantes",
+    "vestido verde oliva",
+    "vestido romántico",
+    "vestido corto"
+   ],
+   "seo_titulo": "Vestido Aurora de hombros descubiertos y volantes | VELA",
+   "seo_descripcion": "Vestido Aurora verde oliva de hombros descubiertos, lazo y falda de volantes. Tallas S a XL. Compra en línea en VELA, Ecuador.",
+   "destacado": true,
+   "estado": "activo",
+   "variantes": [
+    {
+     "sku": "P18-S-VOL",
+     "talla": "S",
+     "color": "Verde oliva",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P18-M-VOL",
+     "talla": "M",
+     "color": "Verde oliva",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P18-L-VOL",
+     "talla": "L",
+     "color": "Verde oliva",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P18-XL-VOL",
+     "talla": "XL",
+     "color": "Verde oliva",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    }
+   ],
+   "imagenes": [
+    {
+     "archivo": "p18-vestido-aurora-01.jpg",
+     "orden": 1,
+     "tipo": "principal",
+     "alt": "Mujer con vestido verde oliva de hombros descubiertos, lazo en la cintura y falda de volantes",
+     "derechos": false,
+     "autor": "Foto genérica de referencia tomada del material del boceto (no es foto propia)",
+     "base": "/img/p/vestido-aurora-01",
+     "anchos": [
+      480,
+      800
+     ],
+     "ancho": 526,
+     "alto": 622
+    }
+   ],
+   "preguntas": [],
+   "pendientes": [],
+   "boceto_pendientes": [
+    "stock",
+    "peso",
+    "derechos de fotos"
+   ]
+  },
+  {
+   "id": "P19",
+   "nombre": "Vestido Marisol",
+   "slug": "vestido-marisol",
+   "categoria": "elegantes",
+   "categoria_nombre": "Elegantes",
+   "descripcion_corta": "Vestido Marisol rosa palo de acabado satinado, escote drapeado y abertura lateral. Largo midi y caída fluida para cenas y eventos.",
+   "descripcion_larga": "Marisol tiene el brillo suave del satén y una caída que se desliza sobre el cuerpo. Su escote drapeado, los tirantes anchos y el corte al cuerpo crean una silueta elegante, y la abertura lateral en la falda midi le da movimiento. El rosa palo es delicado y luminoso, ideal para cenas, bodas de día, graduaciones y celebraciones. Combínalo con sandalias de tacón fino y un clutch dorado, o con un blazer crema y mocasines para una reunión de tarde. Un vestido que transmite feminidad y seguridad en cada paso.",
+   "precio": 31.99,
+   "precio_anterior": null,
+   "precio_incluye_iva": true,
+   "moneda": "USD",
+   "especificaciones": [
+    "Acabado satinado",
+    "escote drapeado",
+    "tirantes anchos",
+    "corte al cuerpo",
+    "largo midi con abertura lateral. (Tela y medidas por confirmar.)"
+   ],
+   "peso_kg": null,
+   "dimensiones_cm": [
+    null,
+    null,
+    null
+   ],
+   "cuidados": null,
+   "etiquetas": [
+    "vestido satinado",
+    "vestido rosa palo",
+    "escote drapeado",
+    "vestido midi",
+    "vestido de fiesta"
+   ],
+   "seo_titulo": "Vestido Marisol satinado rosa palo | VELA",
+   "seo_descripcion": "Vestido Marisol rosa palo satinado con escote drapeado y abertura lateral. Tallas S a XL. Compra en línea en VELA, Ecuador.",
+   "destacado": true,
+   "estado": "activo",
+   "variantes": [
+    {
+     "sku": "P19-S-RPA",
+     "talla": "S",
+     "color": "Rosa palo",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P19-M-RPA",
+     "talla": "M",
+     "color": "Rosa palo",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P19-L-RPA",
+     "talla": "L",
+     "color": "Rosa palo",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P19-XL-RPA",
+     "talla": "XL",
+     "color": "Rosa palo",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    }
+   ],
+   "imagenes": [
+    {
+     "archivo": "p19-vestido-marisol-01.jpg",
+     "orden": 1,
+     "tipo": "principal",
+     "alt": "Mujer con vestido midi satinado rosa palo de escote drapeado y abertura lateral, con bolso dorado",
+     "derechos": false,
+     "autor": "Foto genérica de referencia tomada del material del boceto (no es foto propia)",
+     "base": "/img/p/vestido-marisol-01",
+     "anchos": [
+      480,
+      800
+     ],
+     "ancho": 526,
+     "alto": 622
+    }
+   ],
+   "preguntas": [],
+   "pendientes": [],
+   "boceto_pendientes": [
+    "stock",
+    "peso",
+    "derechos de fotos"
+   ]
+  },
+  {
+   "id": "P20",
+   "nombre": "Enterizo Lezly",
+   "slug": "enterizo-lezly",
+   "categoria": "conjuntos-y-enterizos",
+   "categoria_nombre": "Conjuntos y enterizos",
+   "descripcion_corta": "Enterizo Lezly negro de escote cuadrado, mangas cortas y cinturón con hebilla. Pierna ancha y tiro alto: elegante y cómodo todo el día.",
+   "descripcion_larga": "Lezly es el enterizo que resuelve el día en una sola prenda. Su escote cuadrado y sus mangas cortas le dan un aire clásico, el cinturón con hebilla marca la cintura y la pierna ancha alarga la figura. El negro lo vuelve elegante y muy fácil de combinar. Úsalo con tacones y aros dorados para una cena, con mocasines y un blazer para la oficina, o con sandalias planas y un bolso de mano para el fin de semana. Tiene la presencia de un vestido con la comodidad de un pantalón, ideal para quienes buscan verse bien sin complicarse.",
+   "precio": 34.99,
+   "precio_anterior": null,
+   "precio_incluye_iva": true,
+   "moneda": "USD",
+   "especificaciones": [
+    "Escote cuadrado",
+    "mangas cortas",
+    "cinturón con hebilla",
+    "tiro alto",
+    "pierna ancha. (Tela y medidas por confirmar.)"
+   ],
+   "peso_kg": null,
+   "dimensiones_cm": [
+    null,
+    null,
+    null
+   ],
+   "cuidados": null,
+   "etiquetas": [
+    "enterizo negro",
+    "jumpsuit",
+    "pierna ancha",
+    "enterizo elegante",
+    "enterizo para mujer"
+   ],
+   "seo_titulo": "Enterizo Lezly negro de pierna ancha | VELA",
+   "seo_descripcion": "Enterizo Lezly negro de escote cuadrado, cinturón y pierna ancha. Tallas S a XL. Compra en línea en VELA, Riobamba, Ecuador.",
+   "destacado": false,
+   "estado": "activo",
+   "variantes": [
+    {
+     "sku": "P20-S-NEG",
+     "talla": "S",
+     "color": "Negro",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P20-M-NEG",
+     "talla": "M",
+     "color": "Negro",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P20-L-NEG",
+     "talla": "L",
+     "color": "Negro",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    },
+    {
+     "sku": "P20-XL-NEG",
+     "talla": "XL",
+     "color": "Negro",
+     "precio": null,
+     "stock": 5,
+     "stock_demo": true
+    }
+   ],
+   "imagenes": [
+    {
+     "archivo": "p20-enterizo-lezly-01.jpg",
+     "orden": 1,
+     "tipo": "principal",
+     "alt": "Mujer con enterizo negro de escote cuadrado, mangas cortas, cinturón y pierna ancha, con bolso negro",
+     "derechos": false,
+     "autor": "Foto genérica de referencia tomada del material del boceto (no es foto propia)",
+     "base": "/img/p/enterizo-lezly-01",
+     "anchos": [
+      480,
+      800
+     ],
+     "ancho": 526,
+     "alto": 622
+    }
+   ],
+   "preguntas": [],
+   "pendientes": [],
+   "boceto_pendientes": [
+    "stock",
+    "peso",
+    "derechos de fotos"
+   ]
+  }
+ ]
+}

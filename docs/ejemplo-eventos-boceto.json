@@ -1,0 +1,399 @@
+[
+  {
+    "nombre": "purchase",
+    "params": {
+      "currency": "USD",
+      "transaction_id": "VEL-QDL5SE72",
+      "value": 32.99,
+      "shipping": 0,
+      "items": [
+        {
+          "item_id": "P11-M-AZM",
+          "item_name": "Vestido Perla",
+          "item_category": "Elegantes",
+          "item_variant": "M · Azul marino",
+          "price": 32.99,
+          "quantity": 1
+        }
+      ]
+    },
+    "hora": "2026-12-11T17:07:57.511Z"
+  },
+  {
+    "nombre": "page_view",
+    "params": {
+      "page_path": "/pedido/confirmacion",
+      "page_title": "Confirmación de pedido | VELA",
+      "page_location": "http://localhost:4173/pedido/confirmacion"
+    },
+    "hora": "2026-12-11T17:07:57.260Z"
+  },
+  {
+    "nombre": "page_view",
+    "params": {
+      "page_path": "/pedido/pago-demo",
+      "page_title": "Pasarela de pago (simulada) | VELA",
+      "page_location": "http://localhost:4173/pedido/pago-demo"
+    },
+    "hora": "2026-12-11T17:07:56.679Z"
+  },
+  {
+    "nombre": "add_payment_info",
+    "params": {
+      "currency": "USD",
+      "value": 32.99,
+      "payment_type": "tarjeta",
+      "items": [
+        {
+          "item_id": "P11-M-AZM",
+          "item_name": "Vestido Perla",
+          "item_category": "Elegantes",
+          "item_variant": "M · Azul marino",
+          "price": 32.99,
+          "quantity": 1
+        }
+      ]
+    },
+    "hora": "2026-12-11T17:07:56.393Z"
+  },
+  {
+    "nombre": "add_shipping_info",
+    "params": {
+      "currency": "USD",
+      "value": 32.99,
+      "shipping_tier": "domicilio",
+      "items": [
+        {
+          "item_id": "P11-M-AZM",
+          "item_name": "Vestido Perla",
+          "item_category": "Elegantes",
+          "item_variant": "M · Azul marino",
+          "price": 32.99,
+          "quantity": 1
+        }
+      ]
+    },
+    "hora": "2026-12-11T17:07:56.027Z"
+  },
+  {
+    "nombre": "page_view",
+    "params": {
+      "page_path": "/checkout",
+      "page_title": "Finalizar compra | VELA",
+      "page_location": "http://localhost:4173/checkout"
+    },
+    "hora": "2026-12-11T17:07:55.110Z"
+  },
+  {
+    "nombre": "begin_checkout",
+    "params": {
+      "currency": "USD",
+      "value": 32.99,
+      "items": [
+        {
+          "item_id": "P11-M-AZM",
+          "item_name": "Vestido Perla",
+          "item_category": "Elegantes",
+          "item_variant": "M · Azul marino",
+          "price": 32.99,
+          "quantity": 1
+        }
+      ]
+    },
+    "hora": "2026-12-11T17:07:55.094Z"
+  },
+  {
+    "nombre": "page_view",
+    "params": {
+      "page_path": "/carrito",
+      "page_title": "Tu carrito | VELA",
+      "page_location": "http://localhost:4173/carrito"
+    },
+    "hora": "2026-12-11T17:07:54.561Z"
+  },
+  {
+    "nombre": "view_cart",
+    "params": {
+      "currency": "USD",
+      "value": 32.99,
+      "items": [
+        {
+          "item_id": "P11-M-AZM",
+          "item_name": "Vestido Perla",
+          "item_category": "Elegantes",
+          "item_variant": "M · Azul marino",
+          "price": 32.99,
+          "quantity": 1
+        }
+      ]
+    },
+    "hora": "2026-12-11T17:07:54.543Z"
+  },
+  {
+    "nombre": "add_to_cart",
+    "params": {
+      "currency": "USD",
+      "value": 32.99,
+      "items": [
+        {
+          "item_id": "P11-M-AZM",
+          "item_name": "Vestido Perla",
+          "item_category": "Elegantes",
+          "item_variant": "M · Azul marino",
+          "price": 32.99,
+          "quantity": 1
+        }
+      ]
+    },
+    "hora": "2026-12-11T17:07:54.110Z"
+  },
+  {
+    "nombre": "select_size",
+    "params": {
+      "item_id": "P11",
+      "item_name": "Vestido Perla",
+      "item_variant": "M · Azul marino"
+    },
+    "hora": "2026-12-11T17:07:54.077Z"
+  },
+  {
+    "nombre": "size_guide_view",
+    "params": {
+      "item_id": "P11",
+      "item_name": "Vestido Perla",
+      "pagina_origen": "/producto/vestido-perla"
+    },
+    "hora": "2026-12-11T17:07:53.845Z"
+  },
+  {
+    "nombre": "view_item",
+    "params": {
+      "currency": "USD",
+      "value": 32.99,
+      "items": [
+        {
+          "item_id": "P11",
+          "item_name": "Vestido Perla",
+          "item_category": "Elegantes",
+          "price": 32.99,
+          "quantity": 1
+        }
+      ]
+    },
+    "hora": "2026-12-11T17:07:53.283Z"
+  },
+  {
+    "nombre": "page_view",
+    "params": {
+      "page_path": "/producto/vestido-perla",
+      "page_title": "Vestido Perla azul marino con mangas abullonadas | VELA",
+      "page_location": "http://localhost:4173/producto/vestido-perla"
+    },
+    "hora": "2026-12-11T17:07:53.282Z"
+  },
+  {
+    "nombre": "select_item",
+    "params": {
+      "currency": "USD",
+      "item_list_name": "Vestidos VELA",
+      "items": [
+        {
+          "item_id": "P11",
+          "item_name": "Vestido Perla",
+          "item_category": "Elegantes",
+          "price": 32.99,
+          "quantity": 1,
+          "item_list_name": "Vestidos VELA",
+          "index": 4
+        }
+      ]
+    },
+    "hora": "2026-12-11T17:07:53.261Z"
+  },
+  {
+    "nombre": "sort_apply",
+    "params": {
+      "orden": "precio_asc",
+      "item_list_name": "Vestidos VELA"
+    },
+    "hora": "2026-12-11T17:07:52.940Z"
+  },
+  {
+    "nombre": "filter_apply",
+    "params": {
+      "tipo_filtro": "talla",
+      "valor": "M",
+      "item_list_name": "Vestidos VELA"
+    },
+    "hora": "2026-12-11T17:07:52.928Z"
+  },
+  {
+    "nombre": "view_item_list",
+    "params": {
+      "currency": "USD",
+      "item_list_id": "todas",
+      "item_list_name": "Vestidos VELA",
+      "items": [
+        {
+          "item_id": "P02",
+          "item_name": "Vestido Cruzado Floral",
+          "item_category": "Románticos",
+          "price": 29.99,
+          "quantity": 1
+        },
+        {
+          "item_id": "P04",
+          "item_name": "Vestido Midi de Lino",
+          "item_category": "Frescos y fluidos",
+          "price": 39.99,
+          "quantity": 1
+        },
+        {
+          "item_id": "P06",
+          "item_name": "Vestido Bohemio de Niveles",
+          "item_category": "Frescos y fluidos",
+          "price": 34.99,
+          "quantity": 1
+        },
+        {
+          "item_id": "P09",
+          "item_name": "Vestido Midi de Lunares",
+          "item_category": "Románticos",
+          "price": 33.99,
+          "quantity": 1
+        },
+        {
+          "item_id": "P11",
+          "item_name": "Vestido Perla",
+          "item_category": "Elegantes",
+          "price": 32.99,
+          "quantity": 1
+        },
+        {
+          "item_id": "P14",
+          "item_name": "Vestido Alma",
+          "item_category": "Elegantes",
+          "price": 24.99,
+          "quantity": 1
+        },
+        {
+          "item_id": "P18",
+          "item_name": "Vestido Aurora",
+          "item_category": "Románticos",
+          "price": 28.99,
+          "quantity": 1
+        },
+        {
+          "item_id": "P19",
+          "item_name": "Vestido Marisol",
+          "item_category": "Elegantes",
+          "price": 31.99,
+          "quantity": 1
+        },
+        {
+          "item_id": "P01",
+          "item_name": "Vestido Camisero",
+          "item_category": "Casuales",
+          "price": 32.99,
+          "quantity": 1
+        },
+        {
+          "item_id": "P03",
+          "item_name": "Vestido de Mezclilla",
+          "item_category": "Casuales",
+          "price": 36.99,
+          "quantity": 1
+        },
+        {
+          "item_id": "P05",
+          "item_name": "Vestido Ajustado de Punto Rib",
+          "item_category": "Casuales",
+          "price": 27.99,
+          "quantity": 1
+        },
+        {
+          "item_id": "P07",
+          "item_name": "Vestido Tipo Playera Oversize",
+          "item_category": "Casuales",
+          "price": 24.99,
+          "quantity": 1
+        },
+        {
+          "item_id": "P08",
+          "item_name": "Vestido Slip Dress de Satén",
+          "item_category": "Elegantes",
+          "price": 31.99,
+          "quantity": 1
+        },
+        {
+          "item_id": "P10",
+          "item_name": "Vestido Smock",
+          "item_category": "Frescos y fluidos",
+          "price": 35.99,
+          "quantity": 1
+        },
+        {
+          "item_id": "P12",
+          "item_name": "Vestido Zoe",
+          "item_category": "Románticos",
+          "price": 29.99,
+          "quantity": 1
+        },
+        {
+          "item_id": "P13",
+          "item_name": "Vestido Mía",
+          "item_category": "Románticos",
+          "price": 34.99,
+          "quantity": 1
+        },
+        {
+          "item_id": "P15",
+          "item_name": "Vestido Violeta",
+          "item_category": "Frescos y fluidos",
+          "price": 24.99,
+          "quantity": 1
+        },
+        {
+          "item_id": "P16",
+          "item_name": "Vestido Lía",
+          "item_category": "Elegantes",
+          "price": 27.99,
+          "quantity": 1
+        },
+        {
+          "item_id": "P17",
+          "item_name": "Conjunto Camila",
+          "item_category": "Conjuntos y enterizos",
+          "price": 33.99,
+          "quantity": 1
+        },
+        {
+          "item_id": "P20",
+          "item_name": "Enterizo Lezly",
+          "item_category": "Conjuntos y enterizos",
+          "price": 34.99,
+          "quantity": 1
+        }
+      ]
+    },
+    "hora": "2026-12-11T17:07:52.517Z"
+  },
+  {
+    "nombre": "page_view",
+    "params": {
+      "page_path": "/vestidos",
+      "page_title": "Vestidos casuales para mujer | VELA",
+      "page_location": "http://localhost:4173/vestidos"
+    },
+    "hora": "2026-12-11T17:07:52.516Z"
+  },
+  {
+    "nombre": "page_view",
+    "params": {
+      "page_path": "/",
+      "page_title": "VELA | Vestidos casuales para mujer en Riobamba, Ecuador",
+      "page_location": "http://localhost:4173/"
+    },
+    "hora": "2026-12-11T17:07:52.447Z"
+  }
+]

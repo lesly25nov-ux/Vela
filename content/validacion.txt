@@ -1,0 +1,24 @@
+MODO BOCETO: stock de demostración en productos sin stock real. NO usar para la tienda real.
+Productos: 20 | activos y completos: 20 | borrador: 0
+Slugs repetidos: 0 | SKU repetidos: 0 | descripciones cortas repetidas: 0
+
+P01 Vestido Camisero: FALTA stock, peso, derechos de fotos [activo] (publicado en el BOCETO con stock de demostración)
+P02 Vestido Cruzado Floral: FALTA stock, peso, derechos de fotos [activo] (publicado en el BOCETO con stock de demostración)
+P03 Vestido de Mezclilla: FALTA stock, peso, derechos de fotos [activo] (publicado en el BOCETO con stock de demostración)
+P04 Vestido Midi de Lino: FALTA stock, peso, derechos de fotos [activo] (publicado en el BOCETO con stock de demostración)
+P05 Vestido Ajustado de Punto Rib: FALTA stock, peso, derechos de fotos [activo] (publicado en el BOCETO con stock de demostración)
+P06 Vestido Bohemio de Niveles: FALTA stock, peso, derechos de fotos [activo] (publicado en el BOCETO con stock de demostración)
+P07 Vestido Tipo Playera Oversize: FALTA stock, peso, derechos de fotos [activo] (publicado en el BOCETO con stock de demostración)
+P08 Vestido Slip Dress de Satén: FALTA stock, peso, derechos de fotos [activo] (publicado en el BOCETO con stock de demostración)
+P09 Vestido Midi de Lunares: FALTA stock, peso, derechos de fotos [activo] (publicado en el BOCETO con stock de demostración)
+P10 Vestido Smock: FALTA stock, peso, derechos de fotos [activo] (publicado en el BOCETO con stock de demostración)
+P11 Vestido Perla: FALTA stock, peso, derechos de fotos [activo] (publicado en el BOCETO con stock de demostración)
+P12 Vestido Zoe: FALTA stock, peso, derechos de fotos [activo] (publicado en el BOCETO con stock de demostración)
+P13 Vestido Mía: FALTA stock, peso, derechos de fotos [activo] (publicado en el BOCETO con stock de demostración)
+P14 Vestido Alma: FALTA stock, peso, derechos de fotos [activo] (publicado en el BOCETO con stock de demostración)
+P15 Vestido Violeta: FALTA stock, peso, derechos de fotos [activo] (publicado en el BOCETO con stock de demostración)
+P16 Vestido Lía: FALTA stock, peso, derechos de fotos [activo] (publicado en el BOCETO con stock de demostración)
+P17 Conjunto Camila: FALTA stock, peso, derechos de fotos [activo] (publicado en el BOCETO con stock de demostración)
+P18 Vestido Aurora: FALTA stock, peso, derechos de fotos [activo] (publicado en el BOCETO con stock de demostración)
+P19 Vestido Marisol: FALTA stock, peso, derechos de fotos [activo] (publicado en el BOCETO con stock de demostración)
+P20 Enterizo Lezly: FALTA stock, peso, derechos de fotos [activo] (publicado en el BOCETO con stock de demostración)

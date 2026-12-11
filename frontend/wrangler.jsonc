@@ -1,0 +1,11 @@
+// Publicación de la web en Cloudflare Workers (archivos estáticos). No contiene secretos.
+{
+  "name": "vela-tienda",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    // Rutas inexistentes muestran la página 404 de la tienda
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}

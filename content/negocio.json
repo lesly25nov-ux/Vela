@@ -1,0 +1,164 @@
+{
+  "_nota": "Fuente única de datos del negocio VELA. Un valor null o una entrada en 'pendientes' se muestra en la web como [PENDIENTE]. No inventar datos.",
+  "nombre": "VELA",
+  "marca_legal": "VELA",
+  "razon_social": null,
+  "ruc": null,
+  "eslogan": "Tu estilo, tu esencia",
+  "subtitulo": "Descubre vestidos casuales que combinan comodidad, elegancia y personalidad. Encuentra el estilo que mejor representa tu esencia.",
+  "propuesta_valor": "Vestidos casuales para mujer que combinan comodidad, estilo y versatilidad, pensados para acompañarte cada día.",
+  "url_sitio": "https://vela.ec",
+  "_url_sitio_nota": "Dominio de ejemplo tomado del correo del sitio en PDF (hola@vela.ec); confirmar al registrarlo.",
+  "pais": "EC",
+  "ciudad": "Riobamba",
+  "provincia": "Chimborazo",
+  "direccion": null,
+  "telefono_whatsapp": null,
+  "correo": null,
+  "redes": {
+    "instagram": null,
+    "tiktok": null,
+    "facebook": null
+  },
+  "horario": {
+    "dias": null,
+    "apertura": null,
+    "cierre": null,
+    "schema": null
+  },
+  "palabras_whatsapp": [
+    {
+      "palabra": "TALLA",
+      "para": "Te ayudamos a elegir tu talla entre S, M, L y XL."
+    },
+    {
+      "palabra": "ESTILO",
+      "para": "Te sugerimos el vestido que mejor va con tu estilo."
+    },
+    {
+      "palabra": "LOOK",
+      "para": "Te ayudamos a combinar tu vestido para tu próximo plan."
+    }
+  ],
+  "moneda": "USD",
+  "iva": {
+    "tasa": 0.15,
+    "precios_incluyen_iva": true,
+    "nota": "Se publican los precios tal como aparecen en el material de VELA. POR CONFIRMAR si incluyen IVA (tarifa general 15 %)."
+  },
+  "pagos": {
+    "metodos": [
+      "Tarjeta de crédito o débito (pasarela)",
+      "Transferencia bancaria"
+    ],
+    "pasarela": null,
+    "pasarela_contratada": false
+  },
+  "envios": {
+    "courier": null,
+    "solo_ecuador": true,
+    "tarifas_provisionales": true,
+    "_tarifas_nota": "VELA no ha definido courier ni tarifas: el costo de envío aparece como «por confirmar» y no se suma al total del boceto.",
+    "zonas": [
+      {
+        "id": "retiro",
+        "nombre": "Retiro en Riobamba",
+        "costo": 0,
+        "provincias": [],
+        "tiempo": null
+      },
+      {
+        "id": "riobamba",
+        "nombre": "Envío dentro de Chimborazo",
+        "costo": null,
+        "provincias": [
+          "Chimborazo"
+        ],
+        "tiempo": null
+      },
+      {
+        "id": "nacional",
+        "nombre": "Envío al resto del Ecuador",
+        "costo": null,
+        "provincias": [
+          "*"
+        ],
+        "tiempo": null
+      }
+    ],
+    "envio_gratis_desde": null
+  },
+  "devoluciones": {
+    "politica": "[PENDIENTE] Política de cambios y devoluciones por definir con VELA.",
+    "plazo_dias": null
+  },
+  "provincias_ecuador": [
+    "Azuay",
+    "Bolívar",
+    "Cañar",
+    "Carchi",
+    "Chimborazo",
+    "Cotopaxi",
+    "El Oro",
+    "Esmeraldas",
+    "Galápagos",
+    "Guayas",
+    "Imbabura",
+    "Loja",
+    "Los Ríos",
+    "Manabí",
+    "Morona Santiago",
+    "Napo",
+    "Orellana",
+    "Pastaza",
+    "Pichincha",
+    "Santa Elena",
+    "Santo Domingo de los Tsáchilas",
+    "Sucumbíos",
+    "Tungurahua",
+    "Zamora Chinchipe"
+  ],
+  "pendientes": [
+    "Número de WhatsApp oficial (el del PDF parece de ejemplo)",
+    "Correo y enlaces de Instagram y TikTok",
+    "Horario de atención y punto de retiro en Riobamba (¿hay local físico?)",
+    "RUC y razón social",
+    "Pasarela de pago y datos bancarios para transferencias",
+    "Courier, costos y tiempos de envío",
+    "Política y plazo de cambios y devoluciones",
+    "Tabla de medidas S, M, L y XL",
+    "Stock real por talla y color, y peso de cada prenda",
+    "Confirmar si los precios incluyen IVA",
+    "Fotos propias de cada prenda (las actuales son genéricas de referencia)",
+    "Logo en archivo original (el actual se redibujó desde el PDF)",
+    "ID de medición de GA4"
+  ],
+  "guia_tallas": {
+    "unidad": "cm",
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "_nota": "Medidas por talla. null = [PENDIENTE]: VELA debe entregarlas.",
+    "medidas": null
+  },
+  "temporada": {
+    "_nota": "Pop-up de temporada. Apagado por defecto. La oferta la define VELA; mientras sea null se muestra [PENDIENTE].",
+    "activa": false,
+    "id": "temporada-fin-de-ano",
+    "titulo": "Vestidos para cada celebración",
+    "texto": "Looks para tus cenas y reuniones de fin de año.",
+    "desde": null,
+    "hasta": null,
+    "oferta": null,
+    "enlace": "/categoria/elegantes",
+    "boton": "Ver vestidos elegantes"
+  },
+  "boceto": true,
+  "_boceto_nota": "Prototipo para presentar: fotos genéricas de referencia tomadas del material del sitio en PDF, stock de demostración y pago simulado. Cambiar a false solo cuando haya fotos propias, stock real y datos legales.",
+  "_telefono_nota": "El sitio en PDF muestra +593 99 123 4567, que parece un número de ejemplo: no se usa hasta confirmarlo.",
+  "_correo_nota": "El PDF muestra hola@vela.ec: confirmar que exista antes de publicarlo.",
+  "_palabras_nota": "SUGERENCIA para el boceto (el material de VELA no define palabras clave). Confirmar con la marca."
+}
